@@ -47,7 +47,6 @@ Este é um sistema completo de gerenciamento de chamados (HelpDesk) com frontend
 
 ---
 
-
 <p align="center">
   Desenvolvido durante o curso da <strong>Rocketseat</strong> com <img src="heart.svg" width="14" alt="coração"/> por <strong>@mayasrl</strong>.
 </p>
